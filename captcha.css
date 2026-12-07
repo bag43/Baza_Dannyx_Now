@@ -1,0 +1,33 @@
+ .captcha-wrapper {
+    margin: 15px 0;
+    padding: 15px;
+    border: 1px dashed #ccc;
+    border-radius: 5px;
+    background: #fafafa;
+    text-align: center;
+}
+.captcha-hint { font-size: 13px; color: #555; margin: 0 0 15px 0; }
+.captcha-container {
+    display: flex;
+    flex-wrap: wrap;
+    width: 165px;
+    margin: 0 auto;
+    gap: 5px;
+}
+.puzzle-piece {
+    width: 80px;
+    height: 80px;
+    background-color: #e0e0e0;
+    background-size: 160px 160px;
+    cursor: grab;
+    border: 2px solid #333;
+    border-radius: 3px;
+    user-select: none;
+    transition: transform 0.2s;
+    box-sizing: border-box;
+}
+.puzzle-piece:active { cursor: grabbing; transform: scale(1.05); }
+.piece-1 { background-position: 0 0; }
+.piece-2 { background-position: -80px 0; }
+.piece-3 { background-position: 0 -80px; }
+.piece-4 { background-position: -80px -80px; }

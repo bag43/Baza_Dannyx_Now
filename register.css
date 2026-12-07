@@ -1,0 +1,31 @@
+ body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.form-container {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 450px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+h2 { text-align: center; margin-top: 0; }
+
+.row { display: flex; gap: 10px; }
+.row .form-group { flex: 1; }
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+}
+
+.message { padding: 12px; margin-bottom: 15px; border-radius: 4px; font-size: 14px; display: none; }
+.message.error { background: #f8d7da; color: #721c24; display: block; }
+.message.success { background: #d4edda; color: #155724; display: block; }
+
+.back-link { display: block; text-align: center; margin-top: 15px; color: #007bff; text-decoration: none; }

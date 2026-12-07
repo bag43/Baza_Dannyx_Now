@@ -1,0 +1,32 @@
+.top-nav { display: flex; gap: 15px; margin-bottom: 20px; }
+.btn-back {
+    display: inline-block;
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 15px;
+    border: 1px solid #007bff;
+    border-radius: 5px;
+}
+.btn-back:hover { background: #007bff; color: white; }
+
+.badge-ban { background: #dc3545; color: white; }
+.badge-unban { background: #28a745; color: white; }
+.badge-delete { background: #721c24; color: white; }
+.badge-role { background: #007bff; color: white; }
+.badge-backup { background: #17a2b8; color: white; }
+.badge-msg { background: #6f42c1; color: white; }
+
+.pagination { text-align: center; margin-top: 20px; }
+.pagination a, .pagination span {
+    display: inline-block;
+    padding: 6px 12px;
+    margin: 2px;
+    background: white;
+    border-radius: 4px;
+    text-decoration: none;
+    color: #007bff;
+    border: 1px solid #ddd;
+    font-size: 13px;
+}
+.pagination span.active { background: #007bff; color: white; border-color: #007bff; } 

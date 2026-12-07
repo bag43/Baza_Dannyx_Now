@@ -1,0 +1,30 @@
+ .btn-save {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+.btn-save:hover { background: #218838; }
+
+.btn-cancel {
+    display: inline-block;
+    margin-left: 15px;
+    color: #666;
+    text-decoration: none;
+    font-size: 14px;
+}
+.btn-cancel:hover { color: #000; }
+
+.author-notice {
+    background: #fff3cd;
+    padding: 12px 18px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    border-left: 5px solid #ffc107;
+    font-size: 13px;
+    color: #856404;
+}

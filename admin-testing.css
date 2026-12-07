@@ -1,0 +1,52 @@
+ .disk-widget { display: flex; gap: 30px; align-items: center; }
+.disk-stats p { margin: 5px 0; font-size: 15px; }
+.progress-bar {
+    width: 300px;
+    height: 20px;
+    background: #e9ecef;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+.progress-fill { height: 100%; transition: width 0.4s; }
+
+.btn-run {
+    background: #28a745; color: white; border: none;
+    padding: 12px 30px; border-radius: 6px;
+    cursor: pointer; font-size: 16px; font-weight: bold;
+}
+.btn-run:hover { background: #218838; }
+.btn-run:disabled { background: #6c757d; cursor: not-allowed; }
+
+.btn-disk {
+    background: #007bff; color: white; border: none;
+    padding: 12px 30px; border-radius: 6px;
+    cursor: pointer; font-size: 16px; font-weight: bold; margin-top: 15px;
+}
+.btn-disk:hover { background: #0056b3; }
+
+.btn-speed {
+    background: #e83e8c; color: white; border: none;
+    padding: 12px 30px; border-radius: 6px;
+    cursor: pointer; font-size: 16px; font-weight: bold; margin-top: 15px;
+}
+.btn-speed:hover { background: #d91a72; }
+
+.btn-download {
+    background: #17a2b8; color: white; text-decoration: none;
+    padding: 8px 15px; border-radius: 4px;
+    font-weight: bold; font-size: 13px; display: inline-block;
+}
+.btn-download:hover { background: #138496; }
+
+.group-card { border: 1px solid #e0e0e0; border-radius: 8px; margin-bottom: 20px; overflow: hidden; }
+.group-header {
+    background: #f8f9fa;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e0e0e0;
+}
+.group-title { margin: 0; font-size: 16px; }
+.group-meta { font-size: 13px; color: #666; margin-top: 5px; }

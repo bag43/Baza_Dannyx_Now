@@ -1,0 +1,30 @@
+.top-nav { display: flex; gap: 15px; margin-bottom: 20px; }
+.btn-back {
+    display: inline-block;
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 15px;
+    border: 1px solid #007bff;
+    border-radius: 5px;
+}
+.btn-back:hover { background: #007bff; color: white; }
+
+.btn-create {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: 0.3s;
+}
+.btn-create:hover { background: #218838; }
+
+.btn { padding: 6px 14px; border-radius: 4px; text-decoration: none; font-size: 12px; color: white; display: inline-block; margin: 2px; border: none; cursor: pointer; font-weight: bold; }
+.btn:hover { opacity: 0.85; } 

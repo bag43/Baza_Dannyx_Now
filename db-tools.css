@@ -1,0 +1,85 @@
+.btn-create {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.btn-create:hover { background: #218838; }
+
+table.tables {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+    border-radius: 8px;
+    overflow: hidden;
+}
+table.tables th, table.tables td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+table.tables th { background: #343a40; color: white; font-weight: normal; }
+table.tables tr:hover { background: #f8f9fa; }
+
+.btn-view, .btn-edit, .btn-del {
+    padding: 6px 12px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 13px;
+    color: white;
+    display: inline-block;
+    margin-right: 5px;
+}
+.btn-view { background: #17a2b8; }
+.btn-view:hover { background: #138496; }
+.btn-edit { background: #007bff; }
+.btn-edit:hover { background: #0056b3; }
+.btn-del { background: #dc3545; }
+.btn-del:hover { background: #c82333; }
+
+.column-row {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 0.8fr 60px 1fr 40px 40px 40px;
+    gap: 8px;
+    padding: 8px;
+    background: #f8f9fa;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    align-items: center;
+}
+.column-row input[type="text"], .column-row select {
+    padding: 6px 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 13px;
+    box-sizing: border-box;
+    width: 100%;
+}
+.column-row label { display: flex; align-items: center; gap: 3px; font-size: 12px; }
+.column-row .btn-remove {
+    background: #dc3545;
+    color: white;
+    border: none;
+    width: 28px;
+    height: 28px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.btn-add-col {
+    background: #17a2b8;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    margin-top: 5px;
+}
+.btn-add-col:hover { background: #138496; } 

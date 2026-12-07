@@ -1,0 +1,274 @@
+[
+    {
+        "group_id": "20261109_025302_fa56",
+        "timestamp": "2026-11-09 02:53:02",
+        "target_url": "disk_space",
+        "total": 1,
+        "success": 1,
+        "results": [
+            {
+                "login": "Тест Диск",
+                "status": "SUCCESS",
+                "message": "Виджет работает. Свободно на диске: 1.74 ГБ. Размер БД: 0.34 МБ"
+            }
+        ]
+    },
+    {
+        "group_id": "20261109_020428_fa4f",
+        "timestamp": "2026-11-09 02:04:28",
+        "target_url": "speed_test",
+        "total": 1,
+        "success": 1,
+        "results": [
+            {
+                "login": "Тест Скорости",
+                "status": "SUCCESS",
+                "message": "Скорость: 800 МБ\/с (Скачано 50 МБ за 0.06 сек)."
+            }
+        ]
+    },
+    {
+        "group_id": "20261109_020425_cb80",
+        "timestamp": "2026-11-09 02:04:25",
+        "target_url": "disk_space",
+        "total": 1,
+        "success": 1,
+        "results": [
+            {
+                "login": "Тест Диск",
+                "status": "SUCCESS",
+                "message": "Виджет работает. Свободно на диске: 1.75 ГБ. Размер БД: 0.34 МБ"
+            }
+        ]
+    },
+    {
+        "group_id": "20261028_032358_998c",
+        "timestamp": "2026-10-28 03:23:58",
+        "target_url": "speed_test",
+        "total": 1,
+        "success": 1,
+        "results": [
+            {
+                "login": "Тест Скорости",
+                "status": "SUCCESS",
+                "message": "Скорость: 821.02 МБ\/с (Скачано 50 МБ за 0.06 сек)."
+            }
+        ]
+    },
+    {
+        "group_id": "20261028_032339_cb07",
+        "timestamp": "2026-10-28 03:23:39",
+        "target_url": "disk_space",
+        "total": 1,
+        "success": 1,
+        "results": [
+            {
+                "login": "Тест Диск",
+                "status": "SUCCESS",
+                "message": "Виджет работает. Свободно на диске: 1.66 ГБ. Размер БД: 0.34 МБ"
+            }
+        ]
+    },
+    {
+        "group_id": "20261028_032117_2719",
+        "timestamp": "2026-10-28 03:21:17",
+        "target_url": "disk_space",
+        "total": 1,
+        "success": 1,
+        "results": [
+            {
+                "login": "Тест Диск",
+                "status": "SUCCESS",
+                "message": "Виджет диска работает. Всего: 68.35 ГБ, Свободно: 1.66 ГБ"
+            }
+        ]
+    },
+    {
+        "group_id": "20261028_032114_aa3d",
+        "timestamp": "2026-10-28 03:21:14",
+        "target_url": "speed_test",
+        "total": 1,
+        "success": 1,
+        "results": [
+            {
+                "login": "Тест Скорости",
+                "status": "SUCCESS",
+                "message": "Скорость: 892.86 МБ\/с (Скачано 50 МБ за 0.06 сек)."
+            }
+        ]
+    },
+    {
+        "group_id": "20261028_030921_5d91",
+        "timestamp": "2026-10-28 03:09:21",
+        "target_url": "speed_test",
+        "total": 1,
+        "success": 1,
+        "results": [
+            {
+                "login": "Тест Скорости",
+                "status": "SUCCESS",
+                "message": "Скорость: 925.93 МБ\/с (Скачано 50 МБ за 0.05 сек)."
+            }
+        ]
+    },
+    {
+        "group_id": "20261028_030914_816a",
+        "timestamp": "2026-10-28 03:09:14",
+        "target_url": "disk_space",
+        "total": 1,
+        "success": 1,
+        "results": [
+            {
+                "login": "Тест Диск",
+                "status": "SUCCESS",
+                "message": "Виджет диска работает. Всего: 68.35 ГБ, Свободно: 1.66 ГБ"
+            }
+        ]
+    },
+    {
+        "group_id": "20261028_030658_67c1",
+        "timestamp": "2026-10-28 03:06:58",
+        "target_url": "speed_test",
+        "total": 1,
+        "success": 1,
+        "results": [
+            {
+                "login": "Тест Скорости",
+                "status": "SUCCESS",
+                "message": "Скорость: 1002 МБ\/с (Скачано 50 МБ за 0.05 сек)."
+            }
+        ]
+    },
+    {
+        "group_id": "20261028_030400_c099",
+        "timestamp": "2026-10-28 03:04:00",
+        "target_url": "speed_test",
+        "total": 1,
+        "success": 1,
+        "results": [
+            {
+                "login": "Тест Скорости",
+                "status": "SUCCESS",
+                "message": "Скорость: 1307.26 МБ\/с (Загрузка 50 МБ заняла 0.04 сек)."
+            }
+        ]
+    },
+    {
+        "group_id": "20261028_030237_5f69",
+        "timestamp": "2026-10-28 03:02:37",
+        "target_url": "speed_test",
+        "total": 1,
+        "success": 1,
+        "results": [
+            {
+                "login": "Тест Скорости",
+                "status": "SUCCESS",
+                "message": "Скорость соединения: 90.43 МБ\/с (Загрузка 5 МБ заняла 0.06 сек)."
+            }
+        ]
+    },
+    {
+        "group_id": "20261028_030235_6e6d",
+        "timestamp": "2026-10-28 03:02:35",
+        "target_url": "speed_test",
+        "total": 1,
+        "success": 1,
+        "results": [
+            {
+                "login": "Тест Скорости",
+                "status": "SUCCESS",
+                "message": "Скорость соединения: 103.31 МБ\/с (Загрузка 5 МБ заняла 0.05 сек)."
+            }
+        ]
+    },
+    {
+        "group_id": "20261028_025923_df6a",
+        "timestamp": "2026-10-28 02:59:23",
+        "target_url": "disk_space",
+        "total": 1,
+        "success": 1,
+        "results": [
+            {
+                "login": "Тест Диск",
+                "status": "SUCCESS",
+                "message": "Виджет диска работает. Всего: 68.35 ГБ, Свободно: 1.66 ГБ"
+            }
+        ]
+    },
+    {
+        "group_id": "20261028_025917_ebb2",
+        "timestamp": "2026-10-28 02:59:17",
+        "target_url": "disk_space",
+        "total": 1,
+        "success": 1,
+        "results": [
+            {
+                "login": "Тест Диск",
+                "status": "SUCCESS",
+                "message": "Виджет диска работает. Всего: 68.35 ГБ, Свободно: 1.66 ГБ"
+            }
+        ]
+    },
+    {
+        "group_id": "20261028_025900_4b11",
+        "timestamp": "2026-10-28 02:59:00",
+        "target_url": "disk_space",
+        "total": 1,
+        "success": 1,
+        "results": [
+            {
+                "login": "Тест Диск",
+                "status": "SUCCESS",
+                "message": "Виджет диска работает. Всего: 68.35 ГБ, Свободно: 1.66 ГБ"
+            }
+        ]
+    },
+    {
+        "group_id": "20261028_025809_38ad",
+        "timestamp": "2026-10-28 02:58:09",
+        "target_url": "http:\/\/localhost:3000\/index.php",
+        "total": 3,
+        "success": 1,
+        "results": [
+            {
+                "login": "sys_admin_1",
+                "status": "SUCCESS",
+                "message": "Успешная авторизация."
+            },
+            {
+                "login": "admin_1",
+                "status": "FAIL",
+                "message": "Таймаут. URL: http:\/\/localhost:3000\/index.php | Ответ сервера: Неверный пароль! Аккаунт заблокирован после 3 попыток."
+            },
+            {
+                "login": "user_1",
+                "status": "FAIL",
+                "message": "Таймаут. URL: http:\/\/localhost:3000\/index.php | Ответ сервера: Неверный пароль! Аккаунт заблокирован после 3 попыток."
+            }
+        ]
+    },
+    {
+        "group_id": "20261028_023821_9819",
+        "timestamp": "2026-10-28 02:38:21",
+        "target_url": "http:\/\/localhost:3000\/index.php",
+        "total": 3,
+        "success": 1,
+        "results": [
+            {
+                "login": "sys_admin_1",
+                "status": "SUCCESS",
+                "message": "Успешная авторизация."
+            },
+            {
+                "login": "admin_1",
+                "status": "FAIL",
+                "message": "Ошибка: Неверный пароль. Осталось попыток: 1"
+            },
+            {
+                "login": "user_1",
+                "status": "FAIL",
+                "message": "Ошибка: Неверный пароль. Осталось попыток: 1"
+            }
+        ]
+    }
+]
